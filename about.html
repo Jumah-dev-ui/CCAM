@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us | @CCAM</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      line-height: 1.7;
+      color: #0f172a;
+      background: #f8fafc;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    h1, h2, h3 {
+      color: #0f172a;
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 1.1rem;
+      color: #475569;
+      max-width: 750px;
+      margin: 0 auto 60px;
+    }
+
+    /* Hero Section */
+    .about-hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      margin-bottom: 80px;
+    }
+
+    .about-hero img {
+      width: 100%;
+      border-radius: 16px;
+    }
+
+    .about-text p {
+      margin-bottom: 18px;
+      color: #334155;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 70px;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #475569;
+    }
+
+    /* Footer Info */
+    .policy {
+      background: #0f172a;
+      color: #e5e7eb;
+      padding: 60px 20px;
+    }
+
+    .policy .container {
+      padding: 0;
+    }
+
+    .policy h2 {
+      color: #ffffff;
+      margin-bottom: 20px;
+    }
+
+    .policy p {
+      color: #cbd5e1;
+      max-width: 900px;
+      margin-bottom: 15px;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 900px) {
+      .about-hero {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE HEADER -->
+  <div class="container">
+    <h1>About @CCAM</h1>
+    <p class="subtitle">
+      Coding at Mbogo is a collaborative learning initiative where curiosity,
+      structure, and real-world problem-solving come together to shape confident creators.
+    </p>
+
+    <!-- HERO SECTION -->
+    <div class="about-hero">
+      <div class="about-text">
+        <p>
+          <strong>@CCAM (Coding at Mbogo)</strong> exists to make coding understandable,
+          practical, and inclusive. We believe coding is not about memorizing syntax—
+          it’s about learning how systems work and how ideas become solutions.
+        </p>
+        <p>
+          Our learning spaces reflect the real tech world: people of different ages,
+          backgrounds, and skill levels working together, asking questions, and building
+          solutions side by side.
+        </p>
+        <p>
+          We don’t rush learners. We guide them. We don’t isolate learners. We connect them.
+        </p>
+      </div>
+
+      <!-- ABOUT IMAGE -->
+      <img src="aboutus.png" alt="CCAM collaborative coding session">
+    </div>
+
+    <!-- COMPANY VALUES -->
+    <div class="section">
+      <h2>What We Stand For</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Our Company</h3>
+          <p>
+            @CCAM is built on clarity, collaboration, and consistency.
+            We design structured learning journeys that grow with the learner,
+            from first curiosity to confident creation.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Careers</h3>
+          <p>
+            We nurture talent before titles. Our learners gain skills that open
+            doors to technology careers, freelancing, innovation, and entrepreneurship.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Investor Relations</h3>
+          <p>
+            We are building long-term educational infrastructure.
+            Our growth is measured in learner impact, community trust,
+            and scalable digital skills development.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Social Impact</h3>
+          <p>
+            We believe access to coding education should not be a privilege.
+            @CCAM empowers young people and adults from diverse backgrounds
+            to participate meaningfully in the digital economy, breaking cycles
+            of exclusion through skills, confidence, and collaboration.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POLICIES -->
+  <div class="policy">
+    <div class="container">
+      <h2>Trust, Transparency & Reliability</h2>
+
+      <p>
+        <strong>System Status:</strong> Our learning platforms are continuously monitored
+        to ensure reliability, availability, and a smooth learning experience.
+      </p>
+
+      <p>
+        <strong>Privacy Policy:</strong> We respect learner data. Personal information
+        is protected, never misused, and handled responsibly in line with best practices.
+      </p>
+
+      <p>
+        @CCAM is committed to ethical education, learner safety, and responsible technology use.
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Flow</title>
+  <link rel="stylesheet" href="Daily.css">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #f8fafc;
+      margin: 0;
+      padding: 40px 20px;
+      color: #0f172a;
+    }
+
+    /* Page heading */
+    .page-title {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    /* Horizontal line */
+    .divider {
+      width: 300px;
+      height: 2px;
+      background: #0f172a;
+      margin: 16px auto 40px;
+    }
+
+    /* Lesson container */
+    .lesson {
+      max-width: 1000px;
+      margin: 0 auto 40px;
+    }
+
+    /* Lesson number/title */
+    .lesson-title {
+      text-align: center;
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 30px;
+    }
+
+    /* Two-column layout */
+    .lesson-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    /* Video */
+    .lesson-video iframe {
+      width: 100%;
+      height: 280px;
+      border-radius: 10px;
+      border: none;
+    }
+
+    /* Text side */
+    .lesson-text h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .lesson-text p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #334155;
+    }
+    .backhome {
+      max-width: 1000px;
+      margin: 0 auto 20px;
+      display: flex;
+      
+    }
+    .backhome button{align-self: flex-end; }
+
+    .lesson-video {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 */
+}
+
+.lesson-video iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}
+
+
+
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .lesson-content {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <div class="backhome"><button class="btn highlight"><a href="index.html#home">back</a></button></div>
+
+  <!-- Page Heading -->
+  <h1 class="page-title">Computer introduction Course Flow</h1>
+
+
+
+
+  <!-- Bottom Divider -->
+  <div class="divider"></div>
+
+    <!-- Lesson1--> 
+  <div class="lesson">
+  <h2 class="lesson-title">Lesson 1: Computer and Its History</h2>
+
+  <div class="lesson-content">
+    <div class="lesson-video">
+      <iframe 
+        src="https://www.youtube.com/embed/Jj6WS6SwQTg"
+        title="Computer and Its History"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="lesson-text">
+      <h3>Understanding the Basics</h3>
+      <p>
+        This lesson traces the evolution of the computer—from early mechanical machines to modern intelligent systems—to show why programming exists at all. Learners see computers as human-built tools, not magic.
+      </p>
+    </div>
+  </div>
+</div>
+
+ <!-- Bottom Divider -->
+  <div class="divider"></div>
+
+    <!-- Lesson2-->
+  <div class="lesson">
+  <h2 class="lesson-title">Lesson 2: Introduction to Coding Explained</h2>
+
+  <div class="lesson-content">
+    <div class="lesson-video">
+      <iframe 
+        src="https://www.youtube.com/embed/g1J4181W8ss"
+        title="Introduction to Coding Explained"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="lesson-text">
+      <h3>Understanding the Basics</h3>
+      <p>
+        Coding concepts like logic, instructions, and execution flow are explained in plain language. This lesson connects human thinking to machine behavior.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Bottom Divider -->
+  <div class="divider"></div>
+
+   <!-- Lesson3-->
+  <div class="lesson">
+  <h2 class="lesson-title">Lesson 3: Understanding Visual Studio Code</h2>
+
+  <div class="lesson-content">
+    <div class="lesson-video">
+      <iframe 
+        src="https://www.youtube.com/embed/B-s71n0dHUk"
+        title="Visual Studio Code Explained"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="lesson-text">
+      <h3>Understanding the Basics</h3>
+      <p>
+        Learners master VS Code as their professional workspace—files, extensions, navigation, and productivity workflows.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Bottom Divider -->
+  <div class="divider"></div>
+  
+   <!-- Lesson4-->
+   <div class="lesson">
+  <h2 class="lesson-title">Lesson 4: Programming in 2025 and How to Choose</h2>
+
+  <div class="lesson-content">
+    <div class="lesson-video">
+      <iframe 
+        src="https://www.youtube.com/embed/ADjyDF0RNY8"
+        title="Programming in 2025"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="lesson-text">
+      <h3>Understanding the Basics</h3>
+      <p>
+        Learners explore modern programming paths and how to choose strategically based on relevance, opportunity, and long-term growth.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Bottom Divider -->
+  <div class="divider"></div>
+
+    <!-- Lesson5-->
+    <div class="lesson">
+  <h2 class="lesson-title">Lesson 5: Learning to Type as an Essential Skill</h2>
+
+  <div class="lesson-content">
+    <div class="lesson-video">
+      <iframe 
+        src="https://www.youtube.com/embed/iHx2xv12otc"
+        title="Typing as a Programmer"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="lesson-text">
+      <h3>Understanding the Basics</h3>
+      <p>
+        Typing speed and accuracy reduce friction between thought and execution. Efficiency becomes second nature.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Bottom Divider -->
+  <div class="divider"></div>
+
+    <!-- Lesson6-->
+   <div class="lesson">
+  <h2 class="lesson-title">Lesson 6: File Management as a Programmer</h2>
+
+  <div class="lesson-content">
+    <div class="lesson-video">
+      <iframe 
+        src="https://www.youtube.com/embed/MM-MPS57qKA"
+        title="File Management for Programmers"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="lesson-text">
+      <h3>Understanding the Basics</h3>
+      <p>
+        Learners understand folders, naming conventions, and structure—building discipline and scalability early.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Bottom Divider -->
+  <div class="divider"></div>
+
+    <!-- Lesson7-->
+  <div class="lesson">
+  <h2 class="lesson-title">Lesson 7: Essential Skills to Develop as a Programmer</h2>
+
+  <div class="lesson-content">
+    <div class="lesson-video">
+      <iframe 
+        src="https://www.youtube.com/embed/vrmKwQ-JPTA"
+        title="Essential Programmer Skills"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="lesson-text">
+      <h3>Understanding the Basics</h3>
+      <p>
+        Problem-solving, debugging, research, communication, and resilience—what separates professionals from hobbyists.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Bottom Divider -->
+  <div class="divider"></div>
+
+     <!-- Lesson8-->
+   <div class="lesson">
+  <h2 class="lesson-title">Lesson 8: Essence of Coding</h2>
+
+  <div class="lesson-content">
+    <div class="lesson-video">
+      <iframe 
+        src="https://www.youtube.com/embed/OCF5m17Mqck"
+        title="Essence of Coding"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="lesson-text">
+      <h3>Understanding the Basics</h3>
+      <p>
+        Coding is framed as problem-solving, impact creation, and human amplification—not just writing code.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Bottom Divider -->
+  <div class="divider"></div>
+
+
+  <div class="backhome"><button class="btn highlight"><a href="scratchsessions.html">Next Course</a></button></div>
+
+</body>
+<script>
+  if (sessionStorage.getItem("mbogoAuth") !== "true") {
+    window.location.href = "index.html";
+  }
+</script>
+
+
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coder Key | Coding at Mbogo</title>
+
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url('background.png') no-repeat center center fixed;
+      background-size: cover;
+      overflow: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      backdrop-filter: blur(10px) brightness(0.6);
+      z-index: -1;
+    }
+
+    .auth-card {
+      width: 350px;
+      max-width: 90%;
+      padding: 30px;
+      background: rgba(255,255,255,0.85);
+      border-radius: 16px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    .auth-card h2 {
+      margin-bottom: 20px;
+      font-size: 22px;
+      color: #111;
+    }
+
+    .auth-card input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      text-align: center;
+      letter-spacing: 2px;
+      outline: none;
+    }
+
+    .auth-card input:focus {
+      border-color: #1f9d55;
+    }
+
+    .auth-card button,
+    .secondary-btn {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 10px;
+      background: #1f9d55;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: opacity 0.3s;
+    }
+
+    .secondary-btn {
+      background: #22c55e;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .auth-card button:hover,
+    .secondary-btn:hover {
+      opacity: 0.85;
+    }
+
+    #errorMsg {
+      color: red;
+      font-size: 14px;
+      min-height: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="auth-card">
+    <h2>Input Your Coder Key</h2>
+
+    <input
+      type="text"
+      id="coderKey"
+      placeholder="Enter 7-character key"
+      maxlength="7"
+    />
+
+    <p id="errorMsg"></p>
+
+    <button onclick="authenticate()">Go for Lessons</button>
+
+    <a
+      href="https://wa.me/256770618553?text=Hello,%20I%20would%20like%20to%20get%20a%20coder%20key%20for%20the%20Coding%20at%20Mbogo%20course."
+      target="_blank"
+      class="secondary-btn"
+    >
+      Get a Key
+    </a>
+  </div>
+
+  <script>
+    async function authenticate() {
+      const key = document.getElementById("coderKey").value.trim().toUpperCase();
+      const errorMsg = document.getElementById("errorMsg");
+
+      if (key.length !== 7) {
+        errorMsg.textContent = "Key must be exactly 7 characters.";
+        return;
+      }
+
+      try {
+        const res = await fetch('/validate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ key })
+        });
+
+        const data = await res.json();
+        if (data.valid) {
+          sessionStorage.setItem("mbogoAuth", "true");
+          window.location.href = "coursedesignpage.html";
+        } else {
+          errorMsg.textContent = "Invalid coder key.";
+        }
+      } catch (err) {
+        errorMsg.textContent = "Authentication service unavailable.";
+      }
+    }
+  </script>
+
+</body>
+</html>

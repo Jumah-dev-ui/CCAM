@@ -1,0 +1,37 @@
+<!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <input type="text" id="name" name="name" placeholder="Full name" required/>
+          <input type="email" id="email" name="email" placeholder="Email" required/>
+        </div>
+        <div class="form-row">
+          <input type="tel" id="phone" name="phone" placeholder="Phone number" required/>
+        </div>
+        <div class="form-row">
+          <textarea id="message" name="message" rows="6" placeholder="Your message" required></textarea>
+        </div>
+        <div class="form-row">
+          <button type="submit" class="btn primary">Contact Us</button>
+        </div>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+<style>
+/* Contact form */
+.contact-form{max-width:760px;margin:0 auto}
+.form-row{display:flex;gap:12px;margin-bottom:12px}
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row input[type="tel"],
+.form-row textarea,
+#nlEmail{
+  width:100%;padding:12px;border-radius:10px;border:1px solid #e0e6e0;font-size:15px;
+}
+textarea{resize:vertical}
+.form-status{margin-top:8px;color:var(--dark)}
+</style>
